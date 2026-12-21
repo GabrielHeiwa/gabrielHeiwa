@@ -1,59 +1,92 @@
-<h1 align="center">Gabriel Paz</h1>
+# Gabriel Paz
 
-<p align="center">
-  <strong>Desenvolvedor Fullstack</strong> · TypeScript · Node.js · React · React Native
-</p>
+**Desenvolvedor full stack** · TypeScript, Node.js, React e React Native
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/gabriel-paz-dos-santos">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:heiwa.gabriel@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</p>
+<!-- Quando o portfólio estiver no ar, troque "Portfólio (em breve)" por [Portfólio](https://ENDERECO). Faça o mesmo no README.en.md. -->
+Portfólio (em breve) · [LinkedIn](https://www.linkedin.com/in/gabriel-paz-dos-santos) · [E-mail](mailto:heiwa.gabriel@gmail.com) · [English](README.en.md)
+
+Trabalho há mais de 5 anos com produtos web e mobile, do banco de dados à tela. Já fiz aplicativo para mais de 10 mil pessoas, integração com ERP e gerador de PDF para relatórios de centenas de páginas.
+
+## Projetos atuais
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="imagens/booster-reports-escuro.webp">
+        <img src="imagens/booster-reports-claro.webp" alt="Editor do Booster Reports com um romaneio de exemplo aberto">
+      </picture>
+      <h3><a href="https://github.com/GabrielHeiwa/booster-reports-v2">Booster Reports</a></h3>
+      <p>Editor de relatórios no navegador: você traz a planilha, ajusta o modelo e baixa o PDF. Um relatório de 10.000 linhas fica pronto em 2,4 segundos (<a href="https://github.com/GabrielHeiwa/booster-reports-v2#desempenho">como foi medido</a>).</p>
+      <p><sub>TypeScript, React, NestJS, PostgreSQL, Redis, Docker</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="imagens/extract-anything-escuro.webp">
+        <img src="imagens/extract-anything-claro.webp" alt="Painel do extract-anything com contratos de exemplo">
+      </picture>
+      <h3><a href="https://github.com/GabrielHeiwa/extract-anything">extract-anything</a></h3>
+      <p>Tira dados de PDF, áudio, vídeo e sites a partir de um questionário. Cada resposta mostra de onde veio e o quanto dá para confiar nela. Nasceu na Kaisen Solutions.</p>
+      <p><sub>Next.js, TypeScript, Python, FastAPI, SQLite, OpenAI</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="imagens/saldo-diario-escuro.webp">
+        <img src="imagens/saldo-diario-claro.webp" alt="Visão geral do Saldo Diário com dados de exemplo">
+      </picture>
+      <h3>Saldo Diário</h3>
+      <p>Controle de gastos que mostra quanto vai sobrar em cada dia, com parcelas, repetições e fatura do cartão. Código ainda não publicado.</p>
+      <p><sub>Next.js, TypeScript, SQLite, Drizzle</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="imagens/overlay-poe2-escuro.webp">
+        <img src="imagens/overlay-poe2-claro.webp" alt="Duas janelas do Overlay-POE2: atributos de um item e caminho da build">
+      </picture>
+      <h3>Overlay-POE2</h3>
+      <p>Programa para Windows que destaca, durante o jogo, os itens e atributos da sua build em Path of Exile 2. Protótipo em teste, código ainda não publicado.</p>
+      <p><sub>Rust, egui</sub></p>
+    </td>
+  </tr>
+</table>
+
+## Outros projetos
+
+| Projeto | O que é | Feito com |
+|---|---|---|
+| [Balcão](https://github.com/GabrielHeiwa/rigatti-desafio) | Desafio técnico: sistema para várias empresas, com um agente de IA que responde consultando o catálogo de cada uma | TypeScript, Express, MongoDB, React |
+| [Jamalia Cloud](https://github.com/GabrielHeiwa/jamalia_cloud_frn_web) | Painel para servidores de jogos, feito sobre o Pterodactyl. Uma versão nova, do zero, está em planejamento | PHP, React, Docker |
+| [AGDA](https://github.com/GabrielHeiwa/agda) | Coleta e classifica notícias sobre cidades inteligentes | TypeScript, Prisma, SQLite |
+
+## Experiência
+
+**Freelancer, desde 2024.** Sistema que transcreve e analisa ligações de vendas com IA. Trabalho no fluxo de análise em Python no Google Cloud, nos painéis e na segurança do acesso.
+
+**Bean Softwares, 2022 a 2026.** De júnior a pleno em uma software house:
+
+- **App do colaborador da Grendene:** funcionalidades no app, nos totens das fábricas e no portal, usados por mais de 10 mil pessoas.
+- **Boost Reports:** gerador de PDF próprio. Um relatório de mais de 600 páginas, que derrubava o serviço anterior, passou a sair em cerca de 40 segundos.
+- **Flakeflow:** motor que automatiza processos de empresas, com integrações e testes automatizados.
+- **Okean Yachts:** telas e integração com o ERP TOTVS Protheus para controlar os materiais da construção de iates.
+
+**Escalasoft, 2026.** Analista de sistemas em módulos fiscal, contábil e financeiro de ERP.
+
+## Tecnologias
+
+| Área | Ferramentas |
+|---|---|
+| Linguagens | TypeScript, JavaScript, Python |
+| Telas | React, Next.js, React Native, Expo, Tailwind CSS |
+| Servidor | Node.js, Express, NestJS, FastAPI, Hasura |
+| Dados | PostgreSQL, Redis, BigQuery, SQLite |
+| Infraestrutura e testes | Docker, Google Cloud, Jenkins, Playwright, Vitest |
+
+## Formação
+
+Bacharelado em Sistemas de Informação no Instituto Federal Catarinense, Campus Camboriú, com conclusão prevista para o primeiro semestre de 2027. Meu TCC estuda o uso de blockchain em votação eletrônica.
 
 ---
 
-### Sobre
-
-Desenvolvedor Fullstack com mais de 4 anos construindo aplicações web e mobile em produção para clientes enterprise. Atuo de ponta a ponta — do backend em Node.js à interface em React e React Native — com foco em código sustentável, integrações confiáveis e entrega de valor real ao usuário.
-
-- Entrego software que roda em escala: apps com **15.000+ usuários** ativos.
-- Integro sistemas corporativos: **ERPs (TOTVS, Sênior)**, geração de documentos e microsserviços.
-- Trabalho remoto para empresas que valorizam qualidade e autonomia.
-
-### Stack
-
-**Linguagens**
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-
-**Backend**
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat&logo=nestjs&logoColor=white)
-
-**Frontend**
-![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js&logoColor=white)
-![React Native](https://img.shields.io/badge/React_Native-61DAFB?style=flat&logo=react&logoColor=black)
-![Expo](https://img.shields.io/badge/Expo-000020?style=flat&logo=expo&logoColor=white)
-
-### Experiência em destaque
-
-**Desenvolvedor Fullstack** — Bean Softwares · 2022–atual
-
-- Desenvolvimento de aplicativo de RH para a **Grendene**, atendendo mais de 15 mil usuários.
-- Integrações com ERPs corporativos (**TOTVS, Sênior**) para sincronização de dados.
-- Geração de relatórios em PDF e sistemas para redes hoteleiras e eventos corporativos.
-
-### Formação
-
-Bacharelado em Sistemas de Informação — **Instituto Federal Catarinense**, Campus Camboriú *(em andamento)*
-
----
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=GabrielHeiwa&show_icons=true&hide_border=true&count_private=true" alt="GitHub Stats" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GabrielHeiwa&layout=compact&hide_border=true&langs_count=6" alt="Top Languages" height="150" />
-</p>
+Procurando alguém full stack? [Vamos conversar](https://www.linkedin.com/in/gabriel-paz-dos-santos).
