@@ -5,8 +5,6 @@
 <!-- Quando o portfólio estiver no ar, troque "Portfólio (em breve)" por [Portfólio](https://ENDERECO). Faça o mesmo no README.en.md. -->
 Portfólio (em breve) · [LinkedIn](https://www.linkedin.com/in/gabriel-paz-dos-santos) · [E-mail](mailto:heiwa.gabriel@gmail.com) · [English](README.en.md)
 
-Trabalho há mais de 5 anos com produtos web e mobile, do banco de dados à tela. Já fiz aplicativo para mais de 10 mil pessoas, integração com ERP e gerador de PDF para relatórios de centenas de páginas.
-
 ## Projetos atuais
 
 <table>
@@ -33,59 +31,40 @@ Trabalho há mais de 5 anos com produtos web e mobile, do banco de dados à tela
   <tr>
     <td width="50%" valign="top">
       <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="imagens/radar-entrevistas-escuro.webp">
+        <img src="imagens/radar-entrevistas-claro.webp" alt="Quadro do Radar de Entrevistas com vagas de exemplo">
+      </picture>
+      <h3><a href="https://github.com/GabrielHeiwa/radar-entrevistas">Radar de Entrevistas</a></h3>
+      <p>App para acompanhar vagas e se preparar para entrevistas: quadro das candidaturas, calendário, currículo montado para cada vaga e pesquisa da empresa. Roda no próprio computador.</p>
+      <p><sub>Python, FastAPI, SQLite, JavaScript</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <picture>
         <source media="(prefers-color-scheme: dark)" srcset="imagens/saldo-diario-escuro.webp">
         <img src="imagens/saldo-diario-claro.webp" alt="Visão geral do Saldo Diário com dados de exemplo">
       </picture>
-      <h3>Saldo Diário</h3>
-      <p>Controle de gastos que mostra quanto vai sobrar em cada dia, com parcelas, repetições e fatura do cartão. Código ainda não publicado.</p>
+      <h3><a href="https://github.com/GabrielHeiwa/saldo-diario">Saldo Diário</a></h3>
+      <p>Controle de gastos que mostra quanto vai sobrar em cada dia, com parcelas, repetições e fatura do cartão.</p>
       <p><sub>Next.js, TypeScript, SQLite, Drizzle</sub></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="imagens/overlay-poe2-escuro.webp">
         <img src="imagens/overlay-poe2-claro.webp" alt="Duas janelas do Overlay-POE2: atributos de um item e caminho da build">
       </picture>
-      <h3>Overlay-POE2</h3>
-      <p>Programa para Windows que destaca, durante o jogo, os itens e atributos da sua build em Path of Exile 2. Protótipo em teste, código ainda não publicado.</p>
+      <h3><a href="https://github.com/GabrielHeiwa/overlay-poe2">Overlay-POE2</a></h3>
+      <p>Programa para Windows que destaca, durante o jogo, os itens e atributos da sua build em Path of Exile 2. Protótipo em teste.</p>
       <p><sub>Rust, egui</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/GabrielHeiwa/jamalia-cloud">Jamalia Cloud</a></h3>
+      <p>Painel para gerenciar servidores de jogos, com revisões, backups, ambientes, logs e monitoramento em um só lugar. Está sendo escrito do zero: a primeira etapa é criar um servidor de Minecraft pelo painel e jogar com amigos.</p>
+      <p><sub>Previstas: TypeScript, Next.js, Node.js, PostgreSQL, Docker</sub></p>
     </td>
   </tr>
 </table>
-
-## Outros projetos
-
-| Projeto | O que é | Feito com |
-|---|---|---|
-| [Balcão](https://github.com/GabrielHeiwa/rigatti-desafio) | Desafio técnico: sistema para várias empresas, com um agente de IA que responde consultando o catálogo de cada uma | TypeScript, Express, MongoDB, React |
-| [Jamalia Cloud](https://github.com/GabrielHeiwa/jamalia_cloud_frn_web) | Painel para servidores de jogos, feito sobre o Pterodactyl. Uma versão nova, do zero, está em planejamento | PHP, React, Docker |
-| [AGDA](https://github.com/GabrielHeiwa/agda) | Coleta e classifica notícias sobre cidades inteligentes | TypeScript, Prisma, SQLite |
-
-## Experiência
-
-**Freelancer, desde 2024.** Sistema que transcreve e analisa ligações de vendas com IA. Trabalho no fluxo de análise em Python no Google Cloud, nos painéis e na segurança do acesso.
-
-**Bean Softwares, 2022 a 2026.** De júnior a pleno em uma software house:
-
-- **App do colaborador da Grendene:** funcionalidades no app, nos totens das fábricas e no portal, usados por mais de 10 mil pessoas.
-- **Boost Reports:** gerador de PDF próprio. Um relatório de mais de 600 páginas, que derrubava o serviço anterior, passou a sair em cerca de 40 segundos.
-- **Flakeflow:** motor que automatiza processos de empresas, com integrações e testes automatizados.
-- **Okean Yachts:** telas e integração com o ERP TOTVS Protheus para controlar os materiais da construção de iates.
-
-**Escalasoft, 2026.** Analista de sistemas em módulos fiscal, contábil e financeiro de ERP.
-
-## Tecnologias
-
-| Área | Ferramentas |
-|---|---|
-| Linguagens | TypeScript, JavaScript, Python |
-| Telas | React, Next.js, React Native, Expo, Tailwind CSS |
-| Servidor | Node.js, Express, NestJS, FastAPI, Hasura |
-| Dados | PostgreSQL, Redis, BigQuery, SQLite |
-| Infraestrutura e testes | Docker, Google Cloud, Jenkins, Playwright, Vitest |
-
-## Formação
-
-Bacharelado em Sistemas de Informação no Instituto Federal Catarinense, Campus Camboriú, com conclusão prevista para o primeiro semestre de 2027. Meu TCC estuda o uso de blockchain em votação eletrônica.
 
 ---
 
